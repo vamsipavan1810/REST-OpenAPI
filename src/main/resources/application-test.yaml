@@ -1,0 +1,15 @@
+spring:
+
+  config:
+    import: application-secrets.yaml
+
+  datasource:
+    url: ${database.url}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+server:
+  port: 8081

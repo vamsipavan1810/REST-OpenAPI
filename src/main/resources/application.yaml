@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: springboot-configurations
+
+  profiles:
+    active: dev
